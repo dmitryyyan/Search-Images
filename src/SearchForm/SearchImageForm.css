@@ -1,0 +1,60 @@
+/* Хедер зверху */
+.search-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #0077ff;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Інпут всередині хедера */
+.search-input {
+    padding: 10px 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    width: 300px;
+    outline: none;
+    transition: box-shadow 0.25s;
+}
+
+.search-input:focus {
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.8);
+}
+
+/* Кнопка пошуку */
+.search-button {
+    padding: 10px 20px;
+        font-size: 16px;
+        background: #0077ff;
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background 0.25s, transform 0.15s;
+        margin-left: 5px;
+}
+
+.search-button:hover {
+    background: #f0f0f0;
+    transform: translateY(-2px);
+}
+
+.search-button:active {
+    background: #e0e0e0;
+    transform: translateY(0);
+}
+
+/* Додаємо відступ для контенту під хедером */
+body,
+#root {
+    padding-top: 70px;
+    /* висота хедера + відступ */
+}
